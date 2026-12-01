@@ -25,7 +25,7 @@ is not a Codex loading mechanism. Apply each rule only within its scope.
 Also consult the applicable rules for the associated activity (such as committing,
 reviewing, releasing or managing environment variables), even if no file is edited.
 Edit sources under `.agents/rules/` and regenerate Claude adapters with the
-`render-project-rules.py` script from the [public agent-config repository](https://github.com/BehindTheMusicTree/agent-config) at v1.1.0. From a checkout of that repository, run
+`render-project-rules.py` script from the [public agent-config repository](https://github.com/BehindTheMusicTree/agent-config-public) at v1.1.0. From a checkout of that repository, run
 `python3 /path/to/agent-config/scripts/render-project-rules.py . --apply` from
 this project root. Do not edit generated `.claude/rules/` files directly.
 
