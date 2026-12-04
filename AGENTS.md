@@ -16,7 +16,6 @@ is not a Codex loading mechanism. Apply each rule only within its scope.
 - For `**/*`, read `.agents/rules/env-vars.md`.
 - For `**/*`, read `.agents/rules/i18n-alignment.md`.
 - For `**/*`, read `.agents/rules/no-useless-comments.md`.
-- For `**/*`, read `.agents/rules/pr-description-workflow.md`.
 - For `**/*`, read `.agents/rules/semver-guide.md`.
 - For `**/*`, read `.agents/rules/style-guide.md`.
 - For `**/*`, read `.agents/rules/testing.md`.

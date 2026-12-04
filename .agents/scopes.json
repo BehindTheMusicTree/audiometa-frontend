@@ -29,12 +29,6 @@
       "**/*"
     ]
   },
-  "pr-description-workflow": {
-    "source": ".agents/rules/pr-description-workflow.md",
-    "paths": [
-      "**/*"
-    ]
-  },
   "semver-guide": {
     "source": ".agents/rules/semver-guide.md",
     "paths": [
