@@ -66,7 +66,7 @@ See [.claude/rules/commit-message-format.md](.claude/rules/commit-message-format
 
 - **Target** – `main`.
 - **Title** – Same format as commit messages, e.g. `feat(metadata): add batch edit`. The squash merge uses it, so release-please derives the version and changelog entry from it: `feat` → minor, `fix` → patch, `!` → major; other types release nothing. The `pr-title` check enforces the format.
-- **Description** – Draft in `.pr-descriptions/<branch-name>.md` (see [.claude/rules/pr-description-workflow.md](.claude/rules/pr-description-workflow.md)); copy into GitHub when opening the PR. Use [organization pull request template](https://github.com/BehindTheMusicTree/.github/blob/main/.github/pull_request_template.md).
+- **Description** – Use [organization pull request template](https://github.com/BehindTheMusicTree/.github/blob/main/.github/pull_request_template.md).
 - **Checks** – Lint, test, and build must pass. Do not edit [CHANGELOG.md](CHANGELOG.md) by hand.
 
 ## Releasing (maintainers)
